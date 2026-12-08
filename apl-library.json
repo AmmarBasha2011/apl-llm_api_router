@@ -1,0 +1,20 @@
+{
+  "name": "llm_api_router",
+  "package": "llm-api-router",
+  "version": "1.0.0",
+  "title": "مكتبة llm_api_router — مكتبة llm_api_router للغة APL للغة APL",
+  "description": "مكتبة llm_api_router للغة APL. كلمات عربية للغة APL تلف حزمة llm_api_router.",
+  "entry": "llm_api_router_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "llm-api-router"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "llm_api_router"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-llm_api_router"
+}
